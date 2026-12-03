@@ -1,10 +1,56 @@
 {
   "schema_version": "2.0",
   "site_base_url": "https://orikan347.github.io/taixin-website",
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-12-03",
   "source": "Vocus public creator catalogue",
-  "reported_public_article_count": 97,
+  "reported_public_article_count": 98,
   "articles": [
+    {
+      "record_id": "ORI-VOCUS-6B10C774FD8978000127DF2D",
+      "vocus_article_id": "6b10c774fd8978000127df2d",
+      "slug": "article-6b10c774",
+      "title": "一生在追尋什麼？幸福不是追來的，而是發現來的",
+      "seo_title": "一生在追尋什麼？幸福不是追來的，而是發現來的｜Orikan 李泰欣",
+      "description": "我的第一個出發點，會先回想我這一生當中，什麼時候是最幸福的。  我發現，我最幸福的時候，並不是在賺最多錢、得到全台灣第一名的時候，因為那個是快樂。  最幸福並不等於最快樂，快樂只是幸福的其中一種形式，  我確實很快樂，但那卻不是我人生當中最幸福的時刻  而在人生當中，我們又為什麼要逃避痛苦？  我發",
+      "topics": [
+        "thinking-practice"
+      ],
+      "tags": [
+        "幸福",
+        "人生意義",
+        "內在平靜",
+        "活在當下"
+      ],
+      "keywords": [
+        "一生在追尋什麼？幸福不是追來的，而是發現來的",
+        "幸福",
+        "人生意義",
+        "內在平靜",
+        "活在當下",
+        "思考、修身與學習"
+      ],
+      "published_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "vocus_url": "https://vocus.cc/article/6b10c774fd8978000127df2d",
+      "site_url": "https://orikan347.github.io/taixin-website/blog/article-6b10c774/",
+      "source_sha256": "45f1e96913e3ae37e89e912c1c30853f416608d5e6d0a63a651d06e3f0ca7c98",
+      "images": [
+        {
+          "source_url": "https://images.vocus.cc/3e3d4b77-fdd4-49a7-832b-1b4e818f570f.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b10c774fd8978000127df2d-1.png",
+          "filename": "6b10c774fd8978000127df2d-1.png",
+          "sha256": "bb8316ca5a6bc8110f05de09e3f8b77a997b7ddfd91de16523e39ce1a65fbce4",
+          "alt": "一生在追尋什麼？幸福不是追來的，而是發現來的｜Vocus 原圖 1"
+        },
+        {
+          "source_url": "https://images.vocus.cc/313acb02-586f-4f9f-a0aa-c4c6f8b258cd.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b10c774fd8978000127df2d-2.png",
+          "filename": "6b10c774fd8978000127df2d-2.png",
+          "sha256": "2e78744534597d9ab6185f609369178f9fa4c91bdb26b20586e3bf0a9933b1d0",
+          "alt": "一生在追尋什麼？幸福不是追來的，而是發現來的｜Vocus 原圖 2"
+        }
+      ]
+    },
     {
       "record_id": "ORI-VOCUS-6B0A2FE6FD897800014E6E13",
       "vocus_article_id": "6b0a2fe6fd897800014e6e13",
