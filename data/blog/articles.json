@@ -1,10 +1,54 @@
 {
   "schema_version": "2.0",
   "site_base_url": "https://orikan347.github.io/taixin-website",
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-10",
   "source": "Vocus public creator catalogue",
-  "reported_public_article_count": 98,
+  "reported_public_article_count": 99,
   "articles": [
+    {
+      "record_id": "ORI-VOCUS-6B1A012FFD89780001822C0A",
+      "vocus_article_id": "6b1a012ffd89780001822c0a",
+      "slug": "article-6b1a012f",
+      "title": "批判性思維與提問",
+      "seo_title": "批判性思維與提問｜Orikan 李泰欣",
+      "description": "「老師，對於批判性思維 我們是在學習的一開始就要有嗎？ 還是在學會了以後 開始對學習到的東西批判性思維 看能不能更好，是這樣嗎？」  從來沒有錯誤的問題，只有讓你成長的問題。 從來沒有奇怪的問題，只有不會回答的對象。 所以勇於問問題是對的，沒問題才是最大的問題。  我們學習每一個東西，都是先用空杯心",
+      "topics": [
+        "thinking-practice"
+      ],
+      "tags": [
+        "泰欣原創",
+        "自媒體",
+        "Vocus"
+      ],
+      "keywords": [
+        "批判性思維與提問",
+        "泰欣原創",
+        "自媒體",
+        "Vocus",
+        "思考、修身與學習"
+      ],
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "vocus_url": "https://vocus.cc/article/6b1a012ffd89780001822c0a",
+      "site_url": "https://orikan347.github.io/taixin-website/blog/article-6b1a012f/",
+      "source_sha256": "c6e82139063bbab520e7848494b76c7d6be527e275f77cac75f598f561a72858",
+      "images": [
+        {
+          "source_url": "https://images.vocus.cc/856bcaf6-08ee-49d6-8b85-7c44fc4e827c.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b1a012ffd89780001822c0a-1.png",
+          "filename": "6b1a012ffd89780001822c0a-1.png",
+          "sha256": "d93da22ca1d8a23256aef9cbcecc415a2e4b63ec3d480dacab006e407bf5f82f",
+          "alt": "批判性思維與提問｜Vocus 原圖 1"
+        },
+        {
+          "source_url": "https://images.vocus.cc/4000c007-5514-41d0-8efc-410b0b65f853.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b1a012ffd89780001822c0a-2.png",
+          "filename": "6b1a012ffd89780001822c0a-2.png",
+          "sha256": "02be00f4426ffba5a2fc0f38eade10470dcc5d6730fcb8b6a5b9188745ed884a",
+          "alt": "批判性思維與提問｜Vocus 原圖 2"
+        }
+      ]
+    },
     {
       "record_id": "ORI-VOCUS-6B10C774FD8978000127DF2D",
       "vocus_article_id": "6b10c774fd8978000127df2d",
