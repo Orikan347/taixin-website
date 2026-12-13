@@ -1,10 +1,56 @@
 {
   "schema_version": "2.0",
   "site_base_url": "https://orikan347.github.io/taixin-website",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-13",
   "source": "Vocus public creator catalogue",
-  "reported_public_article_count": 99,
+  "reported_public_article_count": 100,
   "articles": [
+    {
+      "record_id": "ORI-VOCUS-6B1DF750FD8978000185FD50",
+      "vocus_article_id": "6b1df750fd8978000185fd50",
+      "slug": "article-6b1df750",
+      "title": "自由是什麼",
+      "seo_title": "自由是什麼｜Orikan 李泰欣",
+      "description": "我們從來就沒有真正的自由，因為自由是相對的。  當你對自己的自律大過於 世界給你的框架的時候，就會自由  當你對自己的價值觀大過於法律限制的時候，就會自由。  可以用一個比喻來想：如果世界是一個大圓，你是一個小圓，  在這個大圓以內，那你在這個大圓裡面怎麼走，你都是自由走來走去的；  可是如果你自己",
+      "topics": [
+        "thinking-practice"
+      ],
+      "tags": [
+        "自由",
+        "自我覺察",
+        "接納",
+        "生命意義"
+      ],
+      "keywords": [
+        "自由是什麼",
+        "自由",
+        "自我覺察",
+        "接納",
+        "生命意義",
+        "思考、修身與學習"
+      ],
+      "published_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "vocus_url": "https://vocus.cc/article/6b1df750fd8978000185fd50",
+      "site_url": "https://orikan347.github.io/taixin-website/blog/article-6b1df750/",
+      "source_sha256": "2b79d61f838a87c72048f26b969aac1939af4fc47b70f7ad9dfc2a9e0938f2f9",
+      "images": [
+        {
+          "source_url": "https://images.vocus.cc/50cf53d5-3ddc-4138-9dd2-f5055ca4fda5.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b1df750fd8978000185fd50-1.png",
+          "filename": "6b1df750fd8978000185fd50-1.png",
+          "sha256": "5ab5cb1acc1199b534fa5e6eca11a17fddafa7cc9efbe456254c1fcb6751ee5a",
+          "alt": "自由是什麼｜Vocus 原圖 1"
+        },
+        {
+          "source_url": "https://images.vocus.cc/7aa24daa-5aab-4cc6-89cc-47e54bbd5c6e.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b1df750fd8978000185fd50-2.png",
+          "filename": "6b1df750fd8978000185fd50-2.png",
+          "sha256": "4057bf7f193945fe793b19dff6cd3938663f1390a6a04fe33f52a4e7c8af3f92",
+          "alt": "自由是什麼｜Vocus 原圖 2"
+        }
+      ]
+    },
     {
       "record_id": "ORI-VOCUS-6B1A012FFD89780001822C0A",
       "vocus_article_id": "6b1a012ffd89780001822c0a",
@@ -30,7 +76,7 @@
         "思考、修身與學習"
       ],
       "published_at": "2026-12-10",
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-11",
       "vocus_url": "https://vocus.cc/article/6b1a012ffd89780001822c0a",
       "site_url": "https://orikan347.github.io/taixin-website/blog/article-6b1a012f/",
       "source_sha256": "c6e82139063bbab520e7848494b76c7d6be527e275f77cac75f598f561a72858",
