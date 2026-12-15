@@ -1,10 +1,56 @@
 {
   "schema_version": "2.0",
   "site_base_url": "https://orikan347.github.io/taixin-website",
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-15",
   "source": "Vocus public creator catalogue",
-  "reported_public_article_count": 100,
+  "reported_public_article_count": 101,
   "articles": [
+    {
+      "record_id": "ORI-VOCUS-6B2099E2FD89780001405BA0",
+      "vocus_article_id": "6b2099e2fd89780001405ba0",
+      "slug": "article-6b2099e2",
+      "title": "如何邁向幸福快樂？",
+      "seo_title": "如何邁向幸福快樂？｜Orikan 李泰欣",
+      "description": "人類和動物最本質的差別，就是我們發明了語言文字。  雖然我們用語言文字描述這個世界，但語言文字並無法準確地描述這個世界， 語言是充滿模糊性的。  例如，我說的愛跟你說的愛一定不一樣，但我們都用愛這個字。  「原創的複製品」，那這個東西是原創還是複製品？  大部分人認同的定義為客觀， 不過人腦袋裝的都",
+      "topics": [
+        "thinking-practice"
+      ],
+      "tags": [
+        "追尋幸福",
+        "人生哲學",
+        "語言文字",
+        "自我成長"
+      ],
+      "keywords": [
+        "如何邁向幸福快樂？",
+        "追尋幸福",
+        "人生哲學",
+        "語言文字",
+        "自我成長",
+        "思考、修身與學習"
+      ],
+      "published_at": "2026-12-15",
+      "updated_at": "2026-12-15",
+      "vocus_url": "https://vocus.cc/article/6b2099e2fd89780001405ba0",
+      "site_url": "https://orikan347.github.io/taixin-website/blog/article-6b2099e2/",
+      "source_sha256": "3353381028f2c527e421b858f3faa69ac6a522aec0db17900f956d65d44689d4",
+      "images": [
+        {
+          "source_url": "https://images.vocus.cc/7f27e66f-ef4f-421c-8108-847d52370221.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b2099e2fd89780001405ba0-1.png",
+          "filename": "6b2099e2fd89780001405ba0-1.png",
+          "sha256": "5c7299fd6a063dcfffd3afee1d3e4594f8872306c059f6e2223ae7feb333c127",
+          "alt": "如何邁向幸福快樂？｜Vocus 原圖 1"
+        },
+        {
+          "source_url": "https://images.vocus.cc/4c83d4d3-1a23-43eb-860c-fd412719e291.png",
+          "site_url": "https://orikan347.github.io/taixin-website/blog/media/6b2099e2fd89780001405ba0-2.png",
+          "filename": "6b2099e2fd89780001405ba0-2.png",
+          "sha256": "bc06593db3f096d532ef710871bc5683bd0433b0ff337fd83d74784c55d5e893",
+          "alt": "如何邁向幸福快樂？｜Vocus 原圖 2"
+        }
+      ]
+    },
     {
       "record_id": "ORI-VOCUS-6B1DF750FD8978000185FD50",
       "vocus_article_id": "6b1df750fd8978000185fd50",
